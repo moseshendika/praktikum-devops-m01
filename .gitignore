@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .env
 *.log
+kredensial-latihan.txt
+app.log
+ringkasan-log.txt
+.app.pid
